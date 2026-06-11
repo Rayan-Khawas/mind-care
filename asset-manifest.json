@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mind-care/static/css/main.2d23a9cf.css",
+    "main.js": "/mind-care/static/js/main.996d34bf.js",
+    "static/js/453.e457f0e2.chunk.js": "/mind-care/static/js/453.e457f0e2.chunk.js",
+    "index.html": "/mind-care/index.html",
+    "main.2d23a9cf.css.map": "/mind-care/static/css/main.2d23a9cf.css.map",
+    "main.996d34bf.js.map": "/mind-care/static/js/main.996d34bf.js.map",
+    "453.e457f0e2.chunk.js.map": "/mind-care/static/js/453.e457f0e2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2d23a9cf.css",
+    "static/js/main.996d34bf.js"
+  ]
+}
